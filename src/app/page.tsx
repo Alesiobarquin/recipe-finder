@@ -35,7 +35,7 @@ export default function Home() {
     <main className="container">
       <h1 className="title">Recipe Finder</h1>
       <p className="subtitle">
-        Enter ingredients you have (e.g., "chicken, pasta") and we'll find the perfect recipe for you.
+        Enter ingredients you have (e.g., "chicken, beef, peas") and we'll find the perfect recipe for you.
       </p>
 
       <form onSubmit={handleSearch} className="search-form">
